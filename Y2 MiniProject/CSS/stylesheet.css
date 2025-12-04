@@ -1,0 +1,134 @@
+:root {
+    --dark: #223030;
+    --brown: #523D35;
+    --sage: #959D90;
+    --tan: #BBA58F;
+    --cream: #E8D9CD;
+    --offwhite: #EFEFE9;
+
+    --text: #223030;
+    --light-text: #555;
+    --radius: 10px;
+}
+
+body {
+    background: var(--offwhite);
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: var(--text);
+}
+
+.container {
+    max-width: 750px;
+    margin: auto;
+    padding: 20px;
+}
+
+header h1 {
+    margin-bottom: 5px;
+    color: var(--brown);
+}
+
+.subtitle {
+    color: var(--sage);
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    margin: 20px 0;
+    background: var(--cream);
+    padding: 10px;
+    border-radius: var(--radius);
+}
+
+.nav-link {
+    margin-right: 10px;
+    text-decoration: none;
+    color: var(--dark);
+    font-weight: bold;
+}
+
+.nav-link.active {
+    color: var(--brown);
+}
+
+.home-buttons button,
+button {
+    padding: 10px 15px;
+    border-radius: var(--radius);
+    border: none;
+    background: var(--brown);
+    color: white;
+    cursor: pointer;
+    display: block;
+    margin: auto;
+}
+
+button.secondary {
+    background: var(--sage);
+}
+
+button:hover {
+    opacity: 0.9;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 10px;
+    border-radius: var(--radius);
+    border: 1px solid var(--sage);
+    background: white;
+}
+
+.stat-box {
+    background: var(--cream);
+    padding: 15px;
+    border-radius: var(--radius);
+    text-align: center;
+    width: 45%;
+}
+
+.stats {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.book-card {
+    background: white;
+    padding: 15px;
+    border-radius: var(--radius);
+    margin-bottom: 10px;
+    border: 1px solid var(--tan);
+}
+
+.api-result-item {
+    background: var(--cream);
+    padding: 10px;
+    border-radius: var(--radius);
+    margin: 10px 0;
+}
+
+p.light-text {
+    color: var(--light-text);
+    font-size: 0.9em;
+    text-align: center;    
+}
+h1, h2, p, label
+{
+    text-align: center;
+}
+
+
+img {
+  width: 50%;
+  display: block;
+    margin: auto;
+    
+
+}

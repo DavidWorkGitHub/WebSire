@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Books</title>
+    <link rel="stylesheet" href="CSS/stylesheet.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="javascript/javascript.js"></script>
+</head>
+<body>
+
+<div class="container">
+
+    <header>
+        <h1>My Books</h1>
+    </header>
+
+    <nav>
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="add-book.html" class="nav-link">Add Book</a>
+        <a href="collection.html" class="nav-link active">View Books</a>
+        <span>Total: <span id="navBookCount"></span></span>
+    </nav>
+
+    <div class="main-content">
+
+        <div class="stats">
+            <div class="stat-box">
+                <div id="totalBooks">0</div>
+                <div class="stat-label">Total</div>
+            </div>
+            <div class="stat-box">
+                <div id="favoriteCount">0</div>
+                <div class="stat-label">Favorites</div>
+            </div>
+        </div>
+
+        <div class="filter-controls">
+            <input type="text" id="searchBooks" placeholder="Search...">
+            <select id="sortBooks">
+                <option value="recent">Recently Added</option>
+                <option value="title">Title A-Z</option>
+            </select>
+        </div>
+
+        <div id="allBooksContainer"></div>
+
+    </div>
+
+</div>
+</body>
+</html>
